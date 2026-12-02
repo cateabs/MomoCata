@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#efd6bb">
   <meta name="description" content="Mohamed et Catarina — une invitation à partager notre mariage, le 23 janvier 2027.">
-  <title>Mohamed &amp; Catarina · Notre invitation V5.30</title>
+  <title>Mohamed &amp; Catarina · Notre invitation V5.31</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
@@ -890,6 +890,9 @@ body::before{opacity:.065!important;}
   padding-top:clamp(8px,calc((100svh - 100vw * 16 / 9 - 56px) / 2),70px)!important;
 }
 .door{transition:transform 2050ms cubic-bezier(.40,.02,.22,1)!important;}
+@media (prefers-reduced-motion:no-preference){
+  .page.opening .door{transition-duration:2400ms!important;}
+}
 .object{transition:width 1780ms cubic-bezier(.40,.02,.22,1),filter 1780ms ease!important;}
 .page.card-revealing .card__picture,
 .page.revealed .card__picture{
@@ -1487,7 +1490,7 @@ body::after,
       revealTimer = setTimeout(startText, 680);
       leftDoor.addEventListener('transitionend', onDoorEnd);
       // Filet de sécurité si transitionend est indisponible.
-      timer = setTimeout(finish, 2300);
+      timer = setTimeout(finish, 2650);
     }
   }
   function restart() {
