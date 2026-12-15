@@ -1438,9 +1438,12 @@ body::after,
   }
 }
 
-/* La version sombre déclarée à WebView reprend la palette du faire-part. */
+/* Fournir à WebView un thème explicite avec les couleurs du programme. */
 @media (prefers-color-scheme:dark){
-  :root{color-scheme:only light;background-color:var(--palette-ivoire)!important;}
+  :root{color-scheme:dark;}
+  html,body,#page,.stage,.card,#details,.scroll-prompt{
+    background-color:var(--palette-ivoire)!important;
+  }
 }
 
 </style>
