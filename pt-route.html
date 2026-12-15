@@ -1,4 +1,6 @@
 ---
 permalink: /PT/
 ---
-{%- include_relative pt/index.html -%}
+{%- capture invitation -%}{%- include_relative pt/index.html -%}{%- endcapture -%}
+{%- capture programme_samsung -%}{%- include programme-samsung.html -%}</head>{%- endcapture -%}
+{{- invitation | replace_first: '</head>', programme_samsung -}}

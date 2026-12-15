@@ -1,4 +1,6 @@
 ---
 permalink: /FR/
 ---
-{%- include_relative index.html -%}
+{%- capture invitation -%}{%- include_relative index.html -%}{%- endcapture -%}
+{%- capture programme_samsung -%}{%- include programme-samsung.html -%}</head>{%- endcapture -%}
+{{- invitation | replace_first: '</head>', programme_samsung -}}

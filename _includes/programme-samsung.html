@@ -1,0 +1,53 @@
+<script>
+  if (/\bSamsungBrowser\//i.test(navigator.userAgent)) {
+    document.documentElement.classList.add('samsung-internet');
+  }
+</script>
+<style id="programme-samsung-v1">
+@media (prefers-color-scheme: dark) {
+  .samsung-internet #details {
+    position: relative;
+    isolation: isolate;
+    color-scheme: only dark;
+    --programme-fond: #31251d;
+    --programme-encart: #403027;
+    --programme-bordure: #80674d;
+    --palette-brun: #f7e9d8;
+    --palette-brun-doux: #e4d1bd;
+    --palette-bronze: #ebbd7a;
+    --palette-olive: #d6df9e;
+    background-color: var(--programme-fond) !important;
+    color: var(--palette-brun);
+  }
+  .samsung-internet #details::before {
+    content: "";
+    position: absolute;
+    inset: -12px 0 0;
+    z-index: -1;
+    background: var(--programme-fond);
+    box-shadow: 0 0 0 100vmax var(--programme-fond);
+    clip-path: inset(0 -100vmax);
+    pointer-events: none;
+  }
+  .samsung-internet #details .detail-panel__name {
+    color: var(--palette-bronze) !important;
+  }
+  .samsung-internet #details :is(.map-card, .practical, .map-card__placeholder) {
+    background: var(--programme-encart) !important;
+    border-color: var(--programme-bordure) !important;
+  }
+  .samsung-internet #details :is(.detail-panel__link, .map-card__external) {
+    color: var(--palette-olive) !important;
+    border-bottom-color: var(--palette-olive) !important;
+  }
+  .samsung-internet #details :is(.detail-panel__link, .map-card__external):is(:hover, :focus-visible) {
+    color: var(--palette-brun) !important;
+  }
+  .samsung-internet #details .map-card__placeholder {
+    color: var(--palette-brun-doux);
+  }
+  .samsung-internet #details .map-card__placeholder span {
+    color: var(--palette-olive);
+  }
+}
+</style>
