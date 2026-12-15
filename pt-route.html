@@ -2,5 +2,9 @@
 permalink: /PT/
 ---
 {%- capture invitation -%}{%- include_relative pt/index.html -%}{%- endcapture -%}
-{%- capture programme_samsung -%}{%- include programme-samsung.html -%}</head>{%- endcapture -%}
-{{- invitation | replace_first: '</head>', programme_samsung -}}
+{%- capture invitation_styles -%}
+{%- include programme-samsung.html -%}
+{%- include ouverture-mobile.html -%}
+</head>
+{%- endcapture -%}
+{{- invitation | replace_first: '</head>', invitation_styles -}}
