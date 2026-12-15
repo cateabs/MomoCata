@@ -1,9 +1,10 @@
-<style id="ouverture-mobile-v541">
+<style id="ouverture-mobile-v542">
 @media (max-width: 600px) and (orientation: portrait) {
   #page {
-    --envelope-height: min(calc((100vw - 12px) * 1672 / 941), calc(100svh - 68px));
+    --envelope-top: max(8px, env(safe-area-inset-top, 0px));
+    --instruction-space: 32px;
+    --envelope-height: min(calc((100vw - 4px) * 1672 / 941), calc(100svh - var(--envelope-top) - var(--instruction-space) - env(safe-area-inset-bottom, 0px)));
     --envelope-width: calc(var(--envelope-height) * 941 / 1672);
-    --envelope-top: 8px;
   }
   #page.expanding, #page.revealed {
     padding-top: var(--envelope-top) !important;
@@ -15,8 +16,13 @@
   #page.expanding .gate { top: 0; }
   #page .card__picture { object-fit: contain !important; }
   #page:not(.opening) .open-button {
-    height: calc(var(--envelope-height) + 56px);
+    height: calc(var(--envelope-height) + var(--instruction-space));
+  }
+  #page .under {
+    margin-top: 4px !important;
+    min-height: 0 !important;
   }
   #page .under__instruction { font-size: 11px; }
+  #page .under__line { display: none; }
 }
 </style>
