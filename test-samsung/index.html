@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<title>Mohamed &amp; Catarina &middot; Test Samsung</title>
+<style>
+:root { color-scheme: only light; background: #efd6bb; }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; } }
+body { margin: 0; background: #efd6bb; color: #594f43; font: 16px/1.45 system-ui, sans-serif; }
+main { width: min(390px, calc(100% - 32px)); margin: 24px auto; }
+h1 { margin: 0; font-size: 23px; }
+h2 { margin: 24px 0 6px; font-size: 17px; }
+.sample { box-sizing: border-box; padding: 18px; border: 1px solid #839360; }
+.sample p { margin: 0; color: inherit; }
+.sample--always, .sample--image { color: #fff8ee; background-color: #303e20; }
+.sample--image { position: relative; isolation: isolate; overflow: hidden; }
+.sample--image img { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+#details { background-color: #efd6bb; }
+#details::before { display: none; }
+</style>
+<script>
+  if (/\bSamsungBrowser\//i.test(navigator.userAgent)) {
+    document.documentElement.classList.add('samsung-internet');
+  }
+</script>
+<style id="programme-samsung-v2">
+@media (prefers-color-scheme: dark) {
+  .samsung-internet #details {
+    position: relative;
+    isolation: isolate;
+    color-scheme: only dark;
+    --programme-fond: #303e20;
+    --programme-encart: #3d4c2b;
+    --programme-bordure: #839360;
+    --palette-brun: #fff8ee;
+    --palette-brun-doux: #efd6bb;
+    --palette-bronze: #efd6bb;
+    --palette-olive: #dfeab8;
+    background-color: var(--programme-fond) !important;
+    color: var(--palette-brun);
+  }
+  .samsung-internet #details::before {
+    content: "";
+    position: absolute;
+    inset: -12px 0 0;
+    z-index: -1;
+    background: var(--programme-fond);
+    box-shadow: 0 0 0 100vmax var(--programme-fond);
+    clip-path: inset(0 -100vmax);
+    pointer-events: none;
+  }
+  .samsung-internet #details .detail-panel__name {
+    color: var(--palette-bronze) !important;
+  }
+  .samsung-internet #details :is(.map-card, .practical, .map-card__placeholder) {
+    background: var(--programme-encart) !important;
+    border-color: var(--programme-bordure) !important;
+  }
+  .samsung-internet #details :is(.detail-panel__link, .map-card__external) {
+    color: var(--palette-olive) !important;
+    border-bottom-color: var(--palette-olive) !important;
+  }
+  .samsung-internet #details :is(.detail-panel__link, .map-card__external):is(:hover, :focus-visible) {
+    color: var(--palette-brun) !important;
+  }
+  .samsung-internet #details .map-card__placeholder {
+    color: var(--palette-brun-doux);
+  }
+  .samsung-internet #details .map-card__placeholder span {
+    color: var(--palette-olive);
+  }
+}
+</style>
+
+</head>
+<body>
+<main>
+<h1>Test du vert olive</h1>
+<p id="status">Informations du navigateur indisponibles</p>
+<h2>A &middot; M&ecirc;me r&eacute;glage que l&rsquo;invitation</h2>
+<div class="sample" id="details"><p>La c&eacute;r&eacute;monie &middot; 14 h 40</p></div>
+<h2>B &middot; Vert olive appliqu&eacute; directement</h2>
+<div class="sample sample--always"><p>La c&eacute;r&eacute;monie &middot; 14 h 40</p></div>
+<h2>C &middot; Vert olive en image</h2>
+<div class="sample sample--image">
+<img width="360" height="130" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAACCCAIAAADkL8XSAAABlUlEQVR4nOzUMQ0AIBAAsQ9BCBJQgH9ZaLi9FdF93xmAYg1AJA4gEweQiQPIxAFk4gAycQCZOIBMHEAmDiATB5CJA8jEAWTiADJxAJk4gEwcQCYOIBMHkIkDyMQBZOIAMnEAmTiATBxAJg4gEweQiQPIxAFk4gAycQCZOIBMHEAmDiATB5CJA8jEAWTiADJxAJk4gEwcQCYOIBMHkIkDyMQBZOIAMnEAmTiATBxAJg4gEweQiQPIxAFk4gAycQCZOIBMHEAmDiATB5CJA8jEAWTiADJxAJk4gEwcQCYOIBMHkIkDyMQBZOIAMnEAmTiATBxAJg4gEweQiQPIxAFk4gAycQCZOIBMHEAmDiATB5CJA8jEAWTiADJxAJk4gEwcQCYOIBMHkIkDyMQBZOIAMnEAmTiATBxAJg4gEweQiQPIxAFk4gAycQCZOIBMHEAmDiATB5CJA8jEAWTiADJxAJk4gEwcQCYOIBMHkIkDyMQBZOIAMnEAmTiATBxAJg4gEweQiQPIxAFk4gAycQCZOIBMHED2AQAA//9ZgGO0AAAABklEQVQDAPZ9AZXQOI+cAAAAAElFTkSuQmCC" alt="">
+<p>La c&eacute;r&eacute;monie &middot; 14 h 40</p>
+</div>
+</main>
+<script>
+  const preference = matchMedia('(prefers-color-scheme: dark)');
+  const samsung = document.documentElement.classList.contains('samsung-internet');
+  function displayStatus() {
+    const browser = samsung ? 'Samsung détecté' : 'Samsung non détecté';
+    const mode = preference.matches ? 'mode sombre signalé' : 'mode sombre non signalé';
+    document.getElementById('status').textContent = browser + ' · ' + mode;
+  }
+  displayStatus();
+  preference.addEventListener('change', displayStatus);
+</script>
+</body>
+</html>
